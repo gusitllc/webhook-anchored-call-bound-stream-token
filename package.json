@@ -1,0 +1,26 @@
+{
+  "name": "webhook-anchored-call-bound-stream-token",
+  "version": "1.0.0",
+  "description": "Defensive-publication reference implementation: A fail-closed trust chain that binds an out-of-band signed-URL credential to in-band telephony protocol state, closing the unauthenticated media-stream toll-fraud hole in public provider-to-Realtime samples.",
+  "license": "AGPL-3.0-or-later",
+  "private": false,
+  "type": "module",
+  "author": "Gustavo Assuncao, PhD (Gus IT LLC)",
+  "homepage": "https://github.com/gusitllc/webhook-anchored-call-bound-stream-token",
+  "keywords": [
+    "webhook-anchored trust chain",
+    "call-bound HMAC stream token",
+    "media-stream WebSocket upgrade authentication",
+    "telephony toll-fraud prevention",
+    "post-handshake credential binding",
+    "fail-closed secret resolution",
+    "constant-time token verification"
+  ],
+  "scripts": {
+    "start": "node src/example.js",
+    "test": "node src/example.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

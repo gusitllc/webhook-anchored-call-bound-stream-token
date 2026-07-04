@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you reference this defensive publication, please cite it as below."
+title: "Webhook-Anchored Call-Bound HMAC Token Chain for Telephony Media-Stream WebSocket Upgrades"
+abstract: >-
+  Public telephony-to-LLM voice samples (Twilio Media Streams into OpenAI Realtime and equivalents) expose a WebSocket "media stream" endpoint that accepts any upgrade request that knows the path — an unauthenticated toll-fraud and account-abuse vector. This defensive publication discloses a fail-closed trust chain that closes the hole. Trust is anchored at the provider's per-request webhook HMAC signature: the answer webhook is verified fail-closed (a module-load failure itself rejects with a Reject control document), and only a verified webhook mints a short-TTL, HMAC-SHA256, call-bound token embedded in the returned Stream URL. The raw HTTP upgrade handler refuses the socket unless the token verifies in constant time and is unexpired, and refuses all upgrades when the surface flag is dark. The distinctive element is post-handshake binding: after the socket opens, the first in-band protocol frame's call identifier is cross-checked against the token's bound identifier, closing credential replay across calls. Secret resolution fails closed to a per-process random key when unconfigured. A verified, dependency-free reference implementation is included. Published 2026-07-03 to establish dated public prior art.
+type: report
+authors:
+  - family-names: "Assuncao"
+    given-names: "Gustavo"
+    affiliation: "Gus IT LLC (Florida, USA)"
+version: "1.0"
+date-released: "2026-07-03"
+license: AGPL-3.0-or-later
+keywords:
+  - webhook-anchored trust chain
+  - call-bound HMAC stream token
+  - media-stream WebSocket upgrade authentication
+  - telephony toll-fraud prevention
+  - post-handshake credential binding
+  - fail-closed secret resolution
+  - constant-time token verification
+repository-code: "https://github.com/gusitllc/webhook-anchored-call-bound-stream-token"

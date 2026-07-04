@@ -1,0 +1,14 @@
+{
+  "name": "webhook-anchored-call-bound-stream-token",
+  "description": "A fail-closed trust chain that binds an out-of-band signed-URL credential to in-band telephony protocol state, closing the unauthenticated media-stream toll-fraud hole in public provider-to-Realtime samples.",
+  "topics": [
+    "telephony-security",
+    "webhook-hmac",
+    "websocket-authentication",
+    "toll-fraud-prevention",
+    "defensive-publication",
+    "voice-ai"
+  ],
+  "visibility": "public",
+  "homepage": ""
+}
